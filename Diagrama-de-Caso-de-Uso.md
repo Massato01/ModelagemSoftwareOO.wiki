@@ -1,122 +1,131 @@
+---
+
 | Identificação | UC_01 - Solicitar um carregador |
 |------------|-----------|
-| Função | Solicitação de livro |
-| Atores | ﾠEste caso de uso descreve o processo de solicitação de carregadores pelo Solicitante |
-| Prioridade | ﾠNão há pré-condições |
-| Pré-condição | ﾠAtores vão a um local designado |
-| Pós-condição | ﾠNão existe ponto de inclusão |
+| Função | Solicita um ou mais livros na biblioteca |
+| Atores | Bibliotecária e Aluna |
+| Prioridade | Essencial |
+| Pré-condição | O usuário deve estar cadastrado no sistema da biblioteca |
+| Pós-condição | Sistema guarda informações sobre o empréstimo |
 
-## Fluxo Principal
 
-1. Solicitante entra no aplicativo.
-2. O sistema exibe a tela de opções do aplicativo.
-3. Solicitante configura sua conta conforme suas preferências.
-4. Solicitante procura pelo serviço de empréstimo de carregador e o seleciona.
-5. O sistema busca um Mutuante próximo que aceite emprestar o carregador.
-6. O sistema calcula e envia um local de encontro próximo.
-7. Solicitante é redirecionado ao método de pagamento.
+#### Fluxo Principal
 
-## Fluxo Secundário
+```
+1. Aluna pega um livro na prateleira
+2. Aluna leva na recepção
+3. Bibliotecária registra o aluguel do livro
+```
 
-1. Solicitante não precisa de um carregador.
-2. Pagamento recusado.
+---
+| Identificação | UC_02 -  Cadastro de aluno |
+|------------|-----------|
+| Função | Cadastrar o aluno caso necessário |
+| Atores | Bibliotecária e Aluna |
+| Prioridade | Essencial |
+| Pré-condição | Não ter cadastro ativo |
+| Pós-condição | O sistema registra informações de cadastro do solicitante |
+
+
+#### Fluxo Principal
+
+```
+1. Bibliotecária verifica se a Aluna já é cadastrada
+2. Bibliotecária faz o cadastro da Aluna no sistema
+```
 
 ---
 
-| Identificação | UC_02 - Solicitar um carregador |
+| Identificação | UC_03 - Renovação de aluguel |
 |------------|-----------|
-| Função | Solicitação de livro |
-| Atores | ﾠEste caso de uso descreve o processo de solicitação de carregadores pelo Solicitante |
-| Prioridade | ﾠNão há pré-condições |
-| Pré-condição | ﾠAtores vão a um local designado |
-| Pós-condição | ﾠNão existe ponto de inclusão |
+| Função | Renova no sistema o tempo de aluguel |
+| Atores | Bibliotecária e Aluna |
+| Prioridade | Não Essencial |
+| Pré-condição | Ter um aluguel de livro em andamento |
+| Pós-condição | Sistema estende o prazo de empréstimo do livro |
 
-## Fluxo Principal
 
-1. Solicitante entra no aplicativo.
-2. O sistema exibe a tela de opções do aplicativo.
-3. Solicitante configura sua conta conforme suas preferências.
-4. Solicitante procura pelo serviço de empréstimo de carregador e o seleciona.
-5. O sistema busca um Mutuante próximo que aceite emprestar o carregador.
-6. O sistema calcula e envia um local de encontro próximo.
-7. Solicitante é redirecionado ao método de pagamento.
+#### Fluxo Principal
 
-## Fluxo Secundário
-
-1. Solicitante não precisa de um carregador.
-2. Pagamento recusado.
+```
+1. Aluna leva o livro na recepção
+2. Bibliotecária registra a extenção do aluguel
+```
 
 ---
 
-| Identificação | UC_03 - Solicitar um carregador |
+| Identificação | UC_04 - Devolução de livro |
 |------------|-----------|
-| Função | Solicitação de livro |
-| Atores | ﾠEste caso de uso descreve o processo de solicitação de carregadores pelo Solicitante |
-| Prioridade | ﾠNão há pré-condições |
-| Pré-condição | ﾠAtores vão a um local designado |
-| Pós-condição | ﾠNão existe ponto de inclusão |
+| Função | Devolve o livro para a prateleira |
+| Atores | Bibliotecária, Aluna e Banco |
+| Prioridade | Essencial |
+| Pré-condição | Ter um empréstimo ativo |
+| Pós-condição | Sistema registra livro como disponível novamente |
 
-## Fluxo Principal
 
-1. Solicitante entra no aplicativo.
-2. O sistema exibe a tela de opções do aplicativo.
-3. Solicitante configura sua conta conforme suas preferências.
-4. Solicitante procura pelo serviço de empréstimo de carregador e o seleciona.
-5. O sistema busca um Mutuante próximo que aceite emprestar o carregador.
-6. O sistema calcula e envia um local de encontro próximo.
-7. Solicitante é redirecionado ao método de pagamento.
+#### Fluxo Principal
 
-## Fluxo Secundário
-
-1. Solicitante não precisa de um carregador.
-2. Pagamento recusado.
+```
+1. Aluna leva o livro na recepção
+2. Bibliotecária analisa se a devolução está no prazo
+3. Bibliotecária registra a devolução
+```
 
 ---
 
-| Identificação | UC_04 - Solicitar um carregador |
+| Identificação | UC_05 - Pagamento de multa |
 |------------|-----------|
-| Função | Solicitação de livro |
-| Atores | ﾠEste caso de uso descreve o processo de solicitação de carregadores pelo Solicitante |
-| Prioridade | ﾠNão há pré-condições |
-| Pré-condição | ﾠAtores vão a um local designado |
-| Pós-condição | ﾠNão existe ponto de inclusão |
+| Função | Paga a multa de atraso caso necessário |
+| Atores | Bibliotecária, Aluna e Banco |
+| Prioridade | Não essencial |
+| Pré-condição | Ter um empréstimo vencido |
+| Pós-condição | Sistema registra isenção de multa |
 
-## Fluxo Principal
 
-1. Solicitante entra no aplicativo.
-2. O sistema exibe a tela de opções do aplicativo.
-3. Solicitante configura sua conta conforme suas preferências.
-4. Solicitante procura pelo serviço de empréstimo de carregador e o seleciona.
-5. O sistema busca um Mutuante próximo que aceite emprestar o carregador.
-6. O sistema calcula e envia um local de encontro próximo.
-7. Solicitante é redirecionado ao método de pagamento.
+#### Fluxo Principal
 
-## Fluxo Secundário
+```
+1. Bibliotecária analisa se a devolução está no prazo
+2. Bibliotecária aciona taxa de multa
+3. Bibliotecária registra a devolução
+```
 
-1. Solicitante não precisa de um carregador.
-2. Pagamento recusado.
+---
+| Identificação | UC_06 - Cadastro de Livro |
+|------------|-----------|
+| Função | Catalóga livro ao sistema da biblioteca |
+| Atores | Bibliotecária |
+| Prioridade | Essencial |
+| Pré-condição | Ter um book sem cadastro |
+| Pós-condição | Livro é catalogado no sistema, e disponibilizado para emprestimo |
+
+
+#### Fluxo Principal
+
+```
+1. Bibliotecária solicita cadastro de livro
+2. Sistema solicita informações de livro
+3. Bibliotecária insere informações de livro
+4. Sistema guarda informações sobre o livro
+```
 
 ---
 
-| Identificação | UC_05 - Solicitar um carregador |
+| Identificação | UC_07 - Consulta de Livro |
 |------------|-----------|
-| Função | Solicitação de livro |
-| Atores | ﾠEste caso de uso descreve o processo de solicitação de carregadores pelo Solicitante |
-| Prioridade | ﾠNão há pré-condições |
-| Pré-condição | ﾠAtores vão a um local designado |
-| Pós-condição | ﾠNão existe ponto de inclusão |
+| Função | Consultar um livro |
+| Atores | Bibliotecária |
+| Prioridade | Essencial |
+| Pré-condição | Ter permissão de acesso ao sistema |
+| Pós-condição | Sistema exibe informações sobre a busca |
 
-## Fluxo Principal
 
-1. Solicitante entra no aplicativo.
-2. O sistema exibe a tela de opções do aplicativo.
-3. Solicitante configura sua conta conforme suas preferências.
-4. Solicitante procura pelo serviço de empréstimo de carregador e o seleciona.
-5. O sistema busca um Mutuante próximo que aceite emprestar o carregador.
-6. O sistema calcula e envia um local de encontro próximo.
-7. Solicitante é redirecionado ao método de pagamento.
+#### Fluxo Principal
 
-## Fluxo Secundário
-
-1. Solicitante não precisa de um carregador.
-2. Pagamento recusado.
+```
+1. Ator solicita busca de um livro.
+2. Sistema solicita palavras-chave sobre o livro a ser buscado.
+3. Ator insere nome palavras-chave do livro a ser buscado.
+4. Sistema exibe informações sobre o livro buscado.
+```
+---

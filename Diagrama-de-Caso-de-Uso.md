@@ -1,6 +1,6 @@
 ---
 
-| Identificação | UC_01 - Solicitar um carregador |
+| Identificação | UC_01 - Solicitação de livro |
 |------------|-----------|
 | Função | Solicita um ou mais livros na biblioteca |
 | Atores | Bibliotecária e Aluna |

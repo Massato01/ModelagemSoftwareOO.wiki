@@ -17,6 +17,12 @@
 3. Bibliotecária registra o aluguel do livro
 ```
 
+#### Fluxo Alternativo
+
+```
+1.1 Livro não reconhecido
+```
+
 ---
 | Identificação | UC_02 -  Cadastro de aluno |
 |------------|-----------|
@@ -34,6 +40,12 @@
 2. Bibliotecária faz o cadastro da Aluna no sistema
 ```
 
+#### Fluxo Alternativo
+
+```
+2.1 Aluno não cadastrado
+```
+
 ---
 
 | Identificação | UC_03 - Renovação de aluguel |
@@ -49,7 +61,13 @@
 
 ```
 1. Aluna leva o livro na recepção
-2. Bibliotecária registra a extenção do aluguel
+2. Bibliotecária registra a extensão do aluguel
+```
+
+#### Fluxo Alternativo
+
+```
+3.1 Devolução pendente/atrasada
 ```
 
 ---
@@ -71,6 +89,12 @@
 3. Bibliotecária registra a devolução
 ```
 
+#### Fluxo Alternativo
+
+```
+4.1 Devolução fora do prazo
+```
+
 ---
 
 | Identificação | UC_05 - Pagamento de multa |
@@ -88,6 +112,12 @@
 1. Bibliotecária analisa se a devolução está no prazo
 2. Bibliotecária aciona taxa de multa
 3. Bibliotecária registra a devolução
+```
+
+#### Fluxo Alternativo
+
+```
+5.1 Falha no pagamento
 ```
 
 ---
@@ -109,6 +139,13 @@
 4. Sistema guarda informações sobre o livro
 ```
 
+#### Fluxo Alternativo
+
+```
+6.1 Informações erradas inseridas
+6.2 Livro já cadastrado
+```
+
 ---
 
 | Identificação | UC_07 - Consulta de Livro |
@@ -127,5 +164,11 @@
 2. Sistema solicita palavras-chave sobre o livro a ser buscado.
 3. Ator insere nome palavras-chave do livro a ser buscado.
 4. Sistema exibe informações sobre o livro buscado.
+```
+
+#### Fluxo Alternativo
+
+```
+7.1 Livro não cadastrado
 ```
 ---

@@ -66,12 +66,6 @@
 2. Bibliotecária registra a extensão do aluguel
 ```
 
-#### Fluxo Alternativo
-
-```
-1.a Devolução pendente/atrasada
-```
-
 ---
 
 | Identificação | UC_04 - Devolução de livro |
@@ -89,12 +83,6 @@
 1. Aluna leva o livro na recepção
 2. Bibliotecária analisa se a devolução está no prazo
 3. Bibliotecária registra a devolução
-```
-
-#### Fluxo Alternativo
-
-```
-1.a Devolução fora do prazo
 ```
 
 ---

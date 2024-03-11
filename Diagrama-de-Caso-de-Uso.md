@@ -45,7 +45,7 @@
 #### Fluxo Alternativo
 
 ```
-1.a Aluna já cadastrado
+1.a Aluna já cadastrada
 ```
 
 ---

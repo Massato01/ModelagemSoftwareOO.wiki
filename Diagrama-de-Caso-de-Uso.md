@@ -22,7 +22,7 @@
 
 ```
 1.a Livro não encontrado
-1.b Aluno busca por outro livro
+1.b Aluna busca por outro livro
 ```
 
 ---

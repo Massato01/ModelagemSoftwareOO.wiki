@@ -22,6 +22,7 @@
 
 ```
 1.a Livro não encontrado
+1.b Retorna ao passo 2 do Fluxo Principal
 ```
 
 ---
@@ -44,7 +45,7 @@
 #### Fluxo Alternativo
 
 ```
-2.a Aluno não cadastrado
+1.a Aluno não cadastrado
 ```
 
 ---
@@ -68,7 +69,7 @@
 #### Fluxo Alternativo
 
 ```
-3.a Devolução pendente/atrasada
+1.a Devolução pendente/atrasada
 ```
 
 ---
@@ -93,7 +94,7 @@
 #### Fluxo Alternativo
 
 ```
-4.a Devolução fora do prazo
+1.a Devolução fora do prazo
 ```
 
 ---
@@ -118,7 +119,7 @@
 #### Fluxo Alternativo
 
 ```
-5.a Falha no pagamento
+1.a Falha no pagamento
 ```
 
 ---
@@ -143,8 +144,8 @@
 #### Fluxo Alternativo
 
 ```
-6.a Informações erradas inseridas
-6.b Livro já cadastrado
+1.a Informações erradas inseridas
+1.b Livro já cadastrado
 ```
 
 ---
@@ -170,6 +171,6 @@
 #### Fluxo Alternativo
 
 ```
-7.a Livro não cadastrado
+1.a Livro não cadastrado
 ```
 ---

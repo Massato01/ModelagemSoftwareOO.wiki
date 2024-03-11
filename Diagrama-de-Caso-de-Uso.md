@@ -107,7 +107,7 @@
 #### Fluxo Alternativo
 
 ```
-1.a Falha no pagamento
+2.a Falha no pagamento
 ```
 
 ---
@@ -159,6 +159,7 @@
 #### Fluxo Alternativo
 
 ```
-1.a Livro não cadastrado
+3.a Livro não reconhecido
+3.b Retorna ao passo 2 do Fluxo Principal
 ```
 ---

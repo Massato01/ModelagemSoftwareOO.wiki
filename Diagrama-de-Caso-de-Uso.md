@@ -12,15 +12,16 @@
 #### Fluxo Principal
 
 ```
-1. Aluna pega um livro na prateleira
-2. Aluna leva na recepção
-3. Bibliotecária registra o aluguel do livro
+1. Aluna busca por um livro
+2. Aluna pega um livro na prateleira
+3. Aluna leva na recepção
+4. Bibliotecária registra o aluguel do livro
 ```
 
 #### Fluxo Alternativo
 
 ```
-1.1 Livro não reconhecido
+1.1 Livro não encontrado
 ```
 
 ---

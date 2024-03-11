@@ -144,8 +144,8 @@
 #### Fluxo Alternativo
 
 ```
-1.a Informações erradas inseridas
-1.b Livro já cadastrado
+3.a Livro já cadastrado
+3.b Retorna ao passo 2 do Fluxo Principal
 ```
 
 ---

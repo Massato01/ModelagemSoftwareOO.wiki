@@ -22,7 +22,7 @@
 
 ```
 1.a Livro não encontrado
-1.b Retorna ao passo 2 do Fluxo Principal
+1.b Aluno busca por outro livro
 ```
 
 ---

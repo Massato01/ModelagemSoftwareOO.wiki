@@ -12,17 +12,17 @@
 #### Fluxo Principal
 
 ```
-1. Aluna busca por um livro
-2. Aluna pega um livro na prateleira
-3. Aluna leva na recepção
-4. Bibliotecária registra o aluguel do livro
+1. Aluna busca pelo livro desejado no catálogo da biblioteca.
+2. Aluna localiza o livro na prateleira.
+3. Aluna leva o livro até a recepção.
+4. Bibliotecária registra o empréstimo do livro no sistema.
 ```
 
 #### Fluxo Alternativo
 
 ```
-1.a Livro não encontrado
-1.b Aluna busca por outro livro
+1. Aluna não encontra o livro desejado no catálogo da biblioteca.
+2. Aluna busca por outro livro.
 ```
 
 ---
@@ -38,14 +38,14 @@
 #### Fluxo Principal
 
 ```
-1. Bibliotecária verifica se a Aluna já é cadastrada
-2. Bibliotecária faz o cadastro da Aluna no sistema
+1. Bibliotecária verifica se a Aluna já possui cadastro no sistema.
+2. Se a Aluna não possuir cadastro, a bibliotecária realiza o cadastro dela no sistema.
 ```
 
 #### Fluxo Alternativo
 
 ```
-1.a Aluna já cadastrada
+1. Aluna já possui cadastro no sistema.
 ```
 
 ---
@@ -62,8 +62,17 @@
 #### Fluxo Principal
 
 ```
-1. Aluna leva o livro na recepção
-2. Bibliotecária registra a extensão do aluguel
+1. Aluna solicita a renovação do aluguel do livro.
+2. Bibliotecária verifica a possibilidade de renovação e estende o prazo de empréstimo no sistema.
+```
+
+#### Fluxo Alternativo
+
+```
+1. Aluna solicita a renovação do aluguel do livro.
+2. O sistema informa que a renovação não é possível, pois o livro já foi renovado o número máximo de vezes permitido.
+3. Aluna decide se deseja retornar o livro na data originalmente prevista ou se prefere encerrar o empréstimo antecipadamente.
+4. Se a aluna optar por encerrar o empréstimo antecipadamente e a bibliotecária registra a devolução.
 ```
 
 ---
@@ -80,9 +89,20 @@
 #### Fluxo Principal
 
 ```
-1. Aluna leva o livro na recepção
-2. Bibliotecária analisa se a devolução está no prazo
-3. Bibliotecária registra a devolução
+1. Aluna devolve o livro na recepção.
+2. Bibliotecária verifica se a devolução está dentro do prazo.
+3. Bibliotecária registra a devolução do livro no sistema.
+```
+
+### Fluxo Alternativo
+
+```
+1. Aluna devolve o livro danificado na recepção.
+2. Bibliotecária registra o livro como danificado no sistema.
+3. Aluna é informada sobre o dano e a possibilidade de ter que arcar com o custo de reparo ou substituição do livro.
+4. Se a aluna concordar em arcar com o custo, a bibliotecária registra o custo no sistema.
+5. Aluna realiza o pagamento.
+6. Bibliotecária inicia o processo de reparo ou substituição do livro.
 ```
 
 ---
@@ -99,15 +119,15 @@
 #### Fluxo Principal
 
 ```
-1. Bibliotecária analisa se a devolução está no prazo
-2. Bibliotecária aciona taxa de multa
-3. Bibliotecária registra a devolução
+1. Bibliotecária verifica se há multa a ser paga devido à devolução fora do prazo.
+2. Se houver multa, a bibliotecária aciona o pagamento.
+3. Bibliotecária registra a devolução do livro no sistema.
 ```
 
 #### Fluxo Alternativo
 
 ```
-2.a Falha no pagamento
+1. Aluna não consegue efetuar o pagamento da multa.
 ```
 
 ---
@@ -123,17 +143,17 @@
 #### Fluxo Principal
 
 ```
-1. Bibliotecária solicita cadastro de livro
-2. Sistema solicita informações de livro
-3. Bibliotecária insere informações de livro
-4. Sistema guarda informações sobre o livro
+1. Bibliotecária solicita o cadastro de um novo livro no sistema.
+2. Sistema solicita as informações necessárias sobre o livro.
+3. Bibliotecária insere as informações do livro no sistema.
+4. Sistema confirma o cadastro do livro.
 ```
 
 #### Fluxo Alternativo
 
 ```
-3.a Livro já cadastrado
-3.b Retorna ao passo 2 do Fluxo Principal
+1. Livro já está cadastrado no sistema.
+2. Retorna ao passo 2 do Fluxo Principal.
 ```
 
 ---
@@ -150,16 +170,16 @@
 #### Fluxo Principal
 
 ```
-1. Ator solicita busca de um livro.
+1. Bibliotecária solicita a busca de um livro no sistema.
 2. Sistema solicita palavras-chave sobre o livro a ser buscado.
-3. Ator insere nome palavras-chave do livro a ser buscado.
-4. Sistema exibe informações sobre o livro buscado.
+3. Bibliotecária insere as palavras-chave do livro.
+4. Sistema exibe as informações sobre o livro buscado.
 ```
 
 #### Fluxo Alternativo
 
 ```
-3.a Livro não reconhecido
-3.b Retorna ao passo 2 do Fluxo Principal
+1. Livro não é reconhecido pelo sistema.
+2. Retorna ao passo 2 do Fluxo Principal.
 ```
 ---

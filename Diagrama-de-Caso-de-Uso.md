@@ -69,8 +69,8 @@
 #### Fluxo Alternativo
 
 ```
-1. Aluna decide se deseja retornar o livro na data originalmente prevista ou se prefere encerrar o empréstimo antecipadamente.
-2. Se a aluna optar por encerrar o empréstimo antecipadamente e a bibliotecária registra a devolução.
+1. Aluna não retorna o livro.
+2. Aluna é notificada para pagar uma multa
 ```
 
 ---

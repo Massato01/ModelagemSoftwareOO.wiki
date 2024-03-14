@@ -63,16 +63,14 @@
 
 ```
 1. Aluna solicita a renovação do aluguel do livro.
-2. Bibliotecária verifica a possibilidade de renovação e estende o prazo de empréstimo no sistema.
+2. Bibliotecária estende o prazo de empréstimo no sistema.
 ```
 
 #### Fluxo Alternativo
 
 ```
-1. Aluna solicita a renovação do aluguel do livro.
-2. O sistema informa que a renovação não é possível, pois o livro já foi renovado o número máximo de vezes permitido.
-3. Aluna decide se deseja retornar o livro na data originalmente prevista ou se prefere encerrar o empréstimo antecipadamente.
-4. Se a aluna optar por encerrar o empréstimo antecipadamente e a bibliotecária registra a devolução.
+1. Aluna decide se deseja retornar o livro na data originalmente prevista ou se prefere encerrar o empréstimo antecipadamente.
+2. Se a aluna optar por encerrar o empréstimo antecipadamente e a bibliotecária registra a devolução.
 ```
 
 ---

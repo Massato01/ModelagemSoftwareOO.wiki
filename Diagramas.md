@@ -1,4 +1,4 @@
 ## Diagrama de Casos de Uso
-![Diagrama de Casos de Uso drawio](https://github.com/Massato01/Biblioteca-FEI/assets/68063338/a0cebc0f-f35a-439a-8a68-717ee315f1c3)
+![Diagrama de Casos de Uso drawio (1)](https://github.com/Massato01/Biblioteca-FEI/assets/68063338/7d09ce8c-bdf0-49c5-9827-114f34e0f1de)
 
 ## Diagrama de Classes

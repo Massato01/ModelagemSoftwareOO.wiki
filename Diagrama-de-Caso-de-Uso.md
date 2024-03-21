@@ -23,6 +23,9 @@
 ```
 1. Aluna não encontra o livro desejado no catálogo da biblioteca.
 2. Aluna busca por outro livro.
+3. Aluna localiza o livro na prateleira.
+4. Aluna leva o livro até a recepção.
+5. Bibliotecária registra o empréstimo do livro no sistema.
 ```
 
 ---
@@ -71,6 +74,8 @@
 ```
 1. Aluna não retorna o livro.
 2. Aluna é notificada para pagar uma multa
+3. Aluna retorna o livro
+4. Aluna paga a multa
 ```
 
 ---
@@ -126,6 +131,8 @@
 
 ```
 1. Aluna não consegue efetuar o pagamento da multa.
+2. Tempo limite se estende para um novo prazo
+3. Aluna paga a multa no novo prazo
 ```
 
 ---
@@ -151,7 +158,6 @@
 
 ```
 1. Livro já está cadastrado no sistema.
-2. Retorna ao passo 2 do Fluxo Principal.
 ```
 
 ---
@@ -178,6 +184,7 @@
 
 ```
 1. Livro não é reconhecido pelo sistema.
-2. Retorna ao passo 2 do Fluxo Principal.
+2. Bibliotecária cadastra o livro no sistema.
+3. Livro aparece disponível no sistema.
 ```
 ---

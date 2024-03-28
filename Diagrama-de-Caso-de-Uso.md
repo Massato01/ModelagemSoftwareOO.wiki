@@ -131,8 +131,8 @@
 
 ```
 1. Aluna não consegue efetuar o pagamento da multa.
-2. Tempo limite se estende para um novo prazo
-3. Aluna paga a multa no novo prazo
+2. Banco aumenta tempo limite se estende para um novo prazo.
+3. Aluna paga a multa no novo prazo.
 ```
 
 ---

@@ -5,5 +5,5 @@
 ![diagrama_de_classes drawio](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/d4662563-4acf-4d8b-851a-9f7f2c92a189)
 
 ## Diagrama de Sequências
-![diagrama_de_classes drawio](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/8ac48651-d628-4a51-8adf-9bccab8e2632)
+
 

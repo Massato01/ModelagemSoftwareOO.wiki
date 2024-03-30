@@ -66,16 +66,18 @@
 
 ```
 1. Aluna solicita a renovação do aluguel do livro.
-2. Bibliotecária estende o prazo de empréstimo no sistema.
+2. Bibliotecária aciona a renovação
+3. Bibliotecária estende o prazo de empréstimo no sistema.
 ```
 
 #### Fluxo Alternativo
 
 ```
-1. Aluna não retorna o livro.
-2. Aluna é notificada para pagar uma multa
+1. Aluna não devolve o livro.
+2. Aluna é notificada para pagar uma multa pelo banco
 3. Aluna retorna o livro
 4. Aluna paga a multa
+5. Banco envia o comprovante
 ```
 
 ---

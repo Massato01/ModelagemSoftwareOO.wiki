@@ -104,10 +104,9 @@
 ```
 1. Aluna devolve o livro danificado na recepção.
 2. Bibliotecária registra o livro como danificado no sistema.
-3. Aluna é informada sobre o dano e a possibilidade de ter que arcar com o custo de reparo ou substituição do livro.
-4. Se a aluna concordar em arcar com o custo, a bibliotecária registra o custo no sistema.
-5. Aluna realiza o pagamento.
-6. Bibliotecária inicia o processo de reparo ou substituição do livro.
+3. Aluna é informada sobre o dano e a necessidade de ter que arcar com o custo de reparo ou substituição do livro.
+4. Aluna realiza o pagamento.
+5. Bibliotecária inicia o processo de reparo ou substituição do livro.
 ```
 
 ---

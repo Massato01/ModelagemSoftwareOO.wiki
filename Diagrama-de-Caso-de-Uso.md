@@ -132,6 +132,7 @@
 
 ```
 1. Livro já está cadastrado no sistema.
+2. Bibliotecária deixa o livro em estoque
 ```
 
 ---

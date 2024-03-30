@@ -109,34 +109,7 @@
 ```
 
 ---
-
-| Identificação | UC_05 - Pagamento de multa |
-|------------|-----------|
-| Função | Paga a multa de atraso caso necessário |
-| Atores | Bibliotecária, Aluna e Banco |
-| Prioridade | Não essencial |
-| Pré-condição | Ter um empréstimo vencido |
-| Pós-condição | Sistema registra isenção de multa |
-
-
-#### Fluxo Principal
-
-```
-1. Bibliotecária verifica se há multa a ser paga devido à devolução fora do prazo.
-2. Se houver multa, a bibliotecária aciona o pagamento.
-3. Bibliotecária registra a devolução do livro no sistema.
-```
-
-#### Fluxo Alternativo
-
-```
-1. Aluna não consegue efetuar o pagamento da multa.
-2. Banco aumenta tempo limite se estende para um novo prazo.
-3. Aluna paga a multa no novo prazo.
-```
-
----
-| Identificação | UC_06 - Cadastro de Livro |
+| Identificação | UC_05 - Cadastro de Livro |
 |------------|-----------|
 | Função | Catalóga livro ao sistema da biblioteca |
 | Atores | Bibliotecária |
@@ -162,7 +135,7 @@
 
 ---
 
-| Identificação | UC_07 - Consulta de Livro |
+| Identificação | UC_06 - Consulta de Livro |
 |------------|-----------|
 | Função | Consultar um livro |
 | Atores | Bibliotecária |

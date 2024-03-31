@@ -3,5 +3,9 @@
 - 🏠 [Home](https://github.com/Massato01/Biblioteca-FEI/wiki)
 - 💪 [Equipe](https://github.com/Massato01/Biblioteca-FEI/wiki/Equipe)
 ---
-- 📓 [Diagramas](https://github.com/Massato01/Biblioteca-FEI/wiki/Diagramas)
+### Diagramas
+- ⚙️ [Diagrama de Casos de Uso](https://github.com/Massato01/Biblioteca-FEI/wiki/Diagrama-de-Casos-de-Uso)
+- 🖇️ [Diagrama de Classes](https://github.com/Massato01/Biblioteca-FEI/wiki/Diagrama-de-Classes)
+- 🧮 [Diagrama de Sequências](https://github.com/Massato01/Biblioteca-FEI/wiki/Diagrama-de-Sequências)
+### Documentação
 - 🗒️ [Casos de Uso](https://github.com/Massato01/Biblioteca-FEI/wiki/Diagrama-de-Caso-de-Uso)

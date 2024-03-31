@@ -1,0 +1,1 @@
+![diagrama_de_classes drawio](https://github.com/Massato01/Biblioteca-FEI/assets/68063338/51c298e1-26d2-4efa-a149-1dd215009913)

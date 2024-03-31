@@ -1,3 +1,3 @@
-# Bem-vindo à Biblioteca-FEI wiki!
+# Bem-vindo à wiki da Biblioteca-FEI!
+![image](https://github.com/Massato01/Biblioteca-FEI/assets/68063338/f2bf79fc-38c3-461e-b0ca-e23a3a374554)
 
-![sbc5](https://github.com/Massato01/Biblioteca-FEI/assets/68063338/6b7eed86-677f-4d41-869b-439a8fb05454)

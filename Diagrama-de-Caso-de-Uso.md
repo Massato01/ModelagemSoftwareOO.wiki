@@ -56,7 +56,7 @@
 | Identificação | UC_03 - Renovação de aluguel |
 |------------|-----------|
 | Função | Renova no sistema o tempo de aluguel |
-| Atores | Bibliotecária e Aluna |
+| Atores | Bibliotecária, Aluna e Banco |
 | Prioridade | Não Essencial |
 | Pré-condição | Ter um aluguel de livro em andamento |
 | Pós-condição | Sistema estende o prazo de empréstimo do livro |

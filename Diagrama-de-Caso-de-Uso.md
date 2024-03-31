@@ -132,7 +132,7 @@
 
 ```
 1. Livro já está cadastrado no sistema.
-2. Bibliotecária deixa o livro em guardado no estoque
+2. Bibliotecária guarda o livro em estoque.
 ```
 
 ---
@@ -159,7 +159,6 @@
 
 ```
 1. Livro não é reconhecido pelo sistema.
-2. Bibliotecária cadastra o livro no sistema.
-3. Livro aparece disponível no sistema.
+2. Livro aparece indisponível no sistema.
 ```
 ---

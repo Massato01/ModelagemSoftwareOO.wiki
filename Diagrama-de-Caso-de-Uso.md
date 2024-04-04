@@ -15,7 +15,8 @@
 1. Aluna busca pelo livro desejado no catálogo da biblioteca.
 2. Aluna localiza o livro na prateleira.
 3. Aluna leva o livro até a recepção.
-4. Bibliotecária registra o empréstimo do livro no sistema.
+4. Aluna faz a autenticação.
+5. Bibliotecária registra o empréstimo do livro no sistema.
 ```
 
 #### Fluxo Alternativo
@@ -25,7 +26,8 @@
 2. Aluna busca por outro livro.
 3. Aluna localiza o livro na prateleira.
 4. Aluna leva o livro até a recepção.
-5. Bibliotecária registra o empréstimo do livro no sistema.
+5. Aluna faz a autenticação.
+6. Bibliotecária registra o empréstimo do livro no sistema.
 ```
 
 ---
@@ -41,14 +43,16 @@
 #### Fluxo Principal
 
 ```
-1. Bibliotecária verifica se a Aluna já possui cadastro no sistema.
-2. Se a Aluna não possuir cadastro, a bibliotecária realiza o cadastro dela no sistema.
+1. Aluna faz a autenticação.
+2. Bibliotecária verifica se a Aluna já possui cadastro no sistema.
+3. Se a Aluna não possuir cadastro, a bibliotecária realiza o cadastro dela no sistema.
 ```
 
 #### Fluxo Alternativo
 
 ```
 1. Aluna já possui cadastro no sistema.
+2. Aluna faz a autenticação.
 ```
 
 ---
@@ -66,8 +70,9 @@
 
 ```
 1. Aluna solicita a renovação do aluguel do livro.
-2. Bibliotecária aciona a renovação
-3. Bibliotecária estende o prazo de empréstimo no sistema.
+2. Aluna faz a autenticação.
+3. Bibliotecária aciona a renovação.
+4. Bibliotecária estende o prazo de empréstimo no sistema.
 ```
 
 #### Fluxo Alternativo

@@ -43,8 +43,8 @@
 #### Fluxo Principal
 
 ```
-1. Aluna faz a autenticação.
-2. Bibliotecária verifica se a Aluna já possui cadastro no sistema.
+1. Bibliotecária verifica se a Aluna já possui cadastro no sistema.
+2. Aluna faz a autenticação.
 3. Se a Aluna não possuir cadastro, a bibliotecária realiza o cadastro dela no sistema.
 ```
 

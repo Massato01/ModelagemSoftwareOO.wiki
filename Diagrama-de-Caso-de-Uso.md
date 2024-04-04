@@ -51,7 +51,6 @@
 
 ```
 1. Aluna já possui cadastro no sistema.
-2. Aluna faz a autenticação.
 ```
 
 ---

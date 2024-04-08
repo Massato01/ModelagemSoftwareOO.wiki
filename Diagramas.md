@@ -7,16 +7,12 @@
 ## Diagrama de Sequências
 * ### Solicitação de livro
 ![image](https://github.com/Massato01/Biblioteca-FEI/assets/68063338/421975a7-d085-41bf-8d79-238b82107bb4)
-
 * ### Cadastro de aluna
 ![image](https://github.com/Massato01/Biblioteca-FEI/assets/68063338/99153e30-8ad1-490c-926d-2b71714363e6)
-
 * ### Renovação de aluguel
 ![image](https://github.com/Massato01/Biblioteca-FEI/assets/68063338/9ccc087d-c574-4d1a-b49f-34c6cfddde89)
-
 * ### Devolução de livro
 ![image](https://github.com/Massato01/Biblioteca-FEI/assets/68063338/ff621754-92fa-446a-a3e7-c514eb7dafb0)
-
 * ### Cadastro de livro
 ![image](https://github.com/Massato01/Biblioteca-FEI/assets/68063338/224baa5b-d540-4abb-aa06-3674a591dd67)
 

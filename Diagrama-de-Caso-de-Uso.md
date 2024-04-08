@@ -8,15 +8,14 @@
 | Pré-condição | O usuário deve estar cadastrado no sistema da biblioteca |
 | Pós-condição | Sistema guarda informações sobre o empréstimo |
 
-
 #### Fluxo Principal
 
 ```
-1. Aluna busca pelo livro desejado no catálogo da biblioteca.
-2. Aluna localiza o livro na prateleira.
-3. Aluna leva o livro até a recepção.
-4. Aluna faz a autenticação.
-5. Bibliotecária registra o empréstimo do livro no sistema.
+1. Aluna faz a autenticação.
+2. Aluna busca pelo livro desejado no catálogo da biblioteca.
+3. Aluna localiza o livro na prateleira.
+4. Aluna leva o livro até a recepção.
+5. Bibliotecária registra o empréstimo do livro no sistema e informa o prazo de devolução.
 ```
 
 #### Fluxo Alternativo
@@ -27,7 +26,7 @@
 3. Aluna localiza o livro na prateleira.
 4. Aluna leva o livro até a recepção.
 5. Aluna faz a autenticação.
-6. Bibliotecária registra o empréstimo do livro no sistema.
+6. Bibliotecária registra o empréstimo do livro no sistema e informa o prazo de devolução.
 ```
 
 ---
@@ -38,7 +37,6 @@
 | Prioridade | Essencial |
 | Pré-condição | Não ter cadastro ativo |
 | Pós-condição | O sistema registra informações de cadastro do solicitante |
-
 
 #### Fluxo Principal
 
@@ -64,28 +62,28 @@
 |------------|-----------|
 | Função | Renova no sistema o tempo de aluguel |
 | Atores | Bibliotecária, Aluna e Banco |
-| Prioridade | Não Essencial |
+| Prioridade | Não Essencial | 
 | Pré-condição | Ter um aluguel de livro em andamento |
 | Pós-condição | Sistema estende o prazo de empréstimo do livro |
-
 
 #### Fluxo Principal
 
 ```
 1. Aluna solicita a renovação do aluguel do livro.
 2. Aluna faz a autenticação.
-3. Bibliotecária aciona a renovação.
-4. Bibliotecária estende o prazo de empréstimo no sistema.
+3. Bibliotecária verifica o estado do livro.
+4. Se o livro estiver em bom estado, a bibliotecária aciona a renovação.
+5. Bibliotecária estende o prazo de empréstimo no sistema.
 ```
 
 #### Fluxo Alternativo
 
 ```
-1. Aluna não devolve o livro.
-2. Aluna é notificada para pagar uma multa pelo banco
-3. Aluna retorna o livro
-4. Aluna paga a multa
-5. Banco envia o comprovante
+3. Se o livro estiver danificado.
+- 3.1. Bibliotecária registra o livro como danificado no sistema.
+- 3.2. Sistema informa sobre a multa a se pagar.
+- 3.3. Bibliotecária informa a aluna sobre a multa.
+4. Aluna realiza o pagamento.
 ```
 
 ---
@@ -98,23 +96,22 @@
 | Pré-condição | Ter um empréstimo ativo |
 | Pós-condição | Sistema registra livro como disponível novamente |
 
-
 #### Fluxo Principal
 
 ```
-1. Aluna devolve o livro na recepção.
-2. Bibliotecária verifica se a devolução está dentro do prazo.
-3. Bibliotecária registra a devolução do livro no sistema.
+1. Aluna leva o livro até a recepção.
+2. Bibliotecária verifica no sistema se a devolução está dentro do prazo.
+3. Se o livro estiver dentro do prazo e em bom estado, a bibliotecária registra a devolução do livro no sistema.
 ```
 
 ### Fluxo Alternativo
 
 ```
-1. Aluna devolve o livro danificado na recepção.
-2. Bibliotecária registra o livro como danificado no sistema.
-3. Aluna é informada sobre o dano e a necessidade de ter que arcar com o custo de reparo ou substituição do livro.
-4. Aluna realiza o pagamento.
-5. Bibliotecária inicia o processo de reparo ou substituição do livro.
+3. Se o livro estiver fora do prazo, o sistema informa que o livro está atrasado.
+- 3.1. Bibliotecária registra a devolução no sistema.
+- 3.2. Sistema informa sobre a multa a se pagar.
+- 3.3. Bibliotecária informa a aluna sobre a multa.
+- 3.4. Aluna realiza o pagamento.
 ```
 
 ---
@@ -125,7 +122,6 @@
 | Prioridade | Essencial |
 | Pré-condição | Ter um book sem cadastro |
 | Pós-condição | Livro é catalogado no sistema, e disponibilizado para emprestimo |
-
 
 #### Fluxo Principal
 
@@ -156,20 +152,20 @@
 | Pré-condição | Ter permissão de acesso ao sistema |
 | Pós-condição | Sistema exibe informações sobre a busca |
 
-
 #### Fluxo Principal
 
 ```
-1. Bibliotecária solicita a busca de um livro no sistema.
-2. Sistema solicita palavras-chave sobre o livro a ser buscado.
-3. Bibliotecária insere as palavras-chave do livro.
-4. Sistema exibe as informações sobre o livro buscado.
+1. Bibliotecária solicita a consulta de um livro no sistema.
+2. Sistema solicita informações sobre o livro a ser consultado.
+3. Bibliotecária insere as principais informações do livro.
+4. Sistema busca pelo livro informado.
+5. Sistema exibe as informações sobre o livro encontrado e sua quantidade.
 ```
 
 #### Fluxo Alternativo
 
 ```
-1. Livro não é reconhecido pelo sistema.
-2. Livro aparece indisponível no sistema.
+5. Livro não encontrado pelo sistema.
+- 5.1. Sistema alerta sobre a indisponibilidade do livro.
 ```
 ---

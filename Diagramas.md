@@ -22,3 +22,16 @@
 
 * ### Consulta de livro
 ![image](https://github.com/Massato01/Biblioteca-FEI/assets/68063338/7a8a9f2f-c16a-4afb-9d8b-086815e3628a)
+## Diagrama de Estados
+* ### Empréstimo
+![diagrama_de_estados1](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/b329c7ac-ec45-415a-8c2f-2f047ef1d595)
+* ### Aluno
+![diagrama_de_estados2](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/ce5f2131-0ecd-4e53-b435-81c5892bf4c8)
+* ### Autenticação
+![diagrama_de_estados3](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/d75018bb-2ef1-4d38-a101-e13ff8ae3a5f)
+* ### Empréstimo
+![diagrama_de_estados4](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/0f0288b8-e51e-4bde-b985-83eebac102f0)
+* ### Multa
+![diagrama_de_estados5](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/e75f8649-ef3b-4d27-b1e8-0707975bef21)
+
+

@@ -2,7 +2,7 @@
 ![diagrama_de_casos_de_uso drawio](https://github.com/Massato01/Biblioteca-FEI/assets/68063338/d84fff49-081f-4769-a868-e1d5a1d1309f)
 
 ## Diagrama de Classes
-![diagrama_de_classes drawio](https://github.com/Massato01/Biblioteca-FEI/assets/68063338/51c298e1-26d2-4efa-a149-1dd215009913)
+![diagrama_de_classes drawio (1)](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/4a023e1b-a4d7-48b4-8a3f-83e981f67538)
 
 ## Diagrama de Sequências
 * ### Solicitação de livro

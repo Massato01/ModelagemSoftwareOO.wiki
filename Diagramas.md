@@ -6,18 +6,18 @@
 
 ## Diagrama de Sequências
 * ### Solicitação de livro
-![image](https://github.com/Massato01/Biblioteca-FEI/assets/68063338/421975a7-d085-41bf-8d79-238b82107bb4)
+![image](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/53967d14-ad22-4521-9a04-e854b1ae2716)
 * ### Cadastro de aluna
-![image](https://github.com/Massato01/Biblioteca-FEI/assets/68063338/99153e30-8ad1-490c-926d-2b71714363e6)
+![image](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/f7825d07-d364-47c4-8942-abf2bbf76f6c)
 * ### Renovação de aluguel
-![image](https://github.com/Massato01/Biblioteca-FEI/assets/68063338/9ccc087d-c574-4d1a-b49f-34c6cfddde89)
+![image](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/309894a0-7872-4e2a-8b01-ae8cbddf7ad3)
 * ### Devolução de livro
-![image](https://github.com/Massato01/Biblioteca-FEI/assets/68063338/ff621754-92fa-446a-a3e7-c514eb7dafb0)
+![image](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/25b80c5a-e48b-4e52-9970-9210d7013d68)
 * ### Cadastro de livro
-![image](https://github.com/Massato01/Biblioteca-FEI/assets/68063338/224baa5b-d540-4abb-aa06-3674a591dd67)
-
+![image](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/d1b74c16-250f-4098-88c9-887e6b80e353)
 * ### Consulta de livro
-![image](https://github.com/Massato01/Biblioteca-FEI/assets/68063338/7a8a9f2f-c16a-4afb-9d8b-086815e3628a)
+![image](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/830aa810-4db9-4190-b26f-99bdd4ec640e)
+
 ## Diagrama de Estados
 * ### Empréstimo
 ![diagrama_de_estados1](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/4a3efb85-8552-42ab-9d69-e34a9b087c4f)

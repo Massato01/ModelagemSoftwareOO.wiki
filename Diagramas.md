@@ -19,9 +19,9 @@
 ![image](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/830aa810-4db9-4190-b26f-99bdd4ec640e)
 
 ## Diagrama de Estados
-* ### Empréstimo
+* ### Livro
 ![diagrama_de_estados1](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/4a3efb85-8552-42ab-9d69-e34a9b087c4f)
-* ### Aluno
+* ### Aluna
 ![diagrama_de_estados2](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/49dbc6eb-cceb-465d-a226-937fe689d172)
 * ### Autenticação
 ![diagrama_de_estados3](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/a71bd38d-d147-43e1-873b-3bc1a8140128)

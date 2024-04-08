@@ -20,15 +20,15 @@
 ![image](https://github.com/Massato01/Biblioteca-FEI/assets/68063338/7a8a9f2f-c16a-4afb-9d8b-086815e3628a)
 ## Diagrama de Estados
 * ### Empréstimo
-![diagrama_de_estados1](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/b329c7ac-ec45-415a-8c2f-2f047ef1d595)
+![diagrama_de_estados1](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/4a3efb85-8552-42ab-9d69-e34a9b087c4f)
 * ### Aluno
-![diagrama_de_estados2](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/ce5f2131-0ecd-4e53-b435-81c5892bf4c8)
+![diagrama_de_estados2](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/49dbc6eb-cceb-465d-a226-937fe689d172)
 * ### Autenticação
-![diagrama_de_estados3](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/d75018bb-2ef1-4d38-a101-e13ff8ae3a5f)
+![diagrama_de_estados3](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/a71bd38d-d147-43e1-873b-3bc1a8140128)
 * ### Empréstimo
-![diagrama_de_estados4](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/0f0288b8-e51e-4bde-b985-83eebac102f0)
+![diagrama_de_estados4](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/8781a6a6-443a-4e68-b426-2f88bc60c6aa)
 * ### Multa
-![diagrama_de_estados5](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/e75f8649-ef3b-4d27-b1e8-0707975bef21)
+![diagrama_de_estados5](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/b0d70817-7e2d-43e1-8f44-b7a9a7034946)
 * ### Bibliotecária
 ![diagrama_de_estados6](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/3e0d609d-d944-424a-afd1-783798b82cfa)
 

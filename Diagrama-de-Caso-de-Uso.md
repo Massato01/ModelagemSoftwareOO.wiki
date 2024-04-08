@@ -43,14 +43,19 @@
 #### Fluxo Principal
 
 ```
-1. Bibliotecária verifica se a Aluna já possui cadastro no sistema.
-2. Se a Aluna não possuir cadastro, a bibliotecária realiza o cadastro dela no sistema.
+1. Bibliotecária inicializa o cadastro no sistema.
+2. Bibliotecária solicita as informações da aluna
+3. Aluna insere suas informações.
+4. Sistema verifica as informações inseridas.
+5. Sistema confirma o cadastro.
 ```
 
 #### Fluxo Alternativo
 
 ```
-1. Aluna já possui cadastro no sistema.
+5. Se a aluna já possuir cadastro
+* 5.1. Sistema alertará sobre o cadastro existente.
+* 5.1. Bibliotecária apenas confirma o cadastro da aluna no sistema.
 ```
 
 ---

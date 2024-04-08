@@ -133,14 +133,17 @@
 1. Bibliotecária solicita o cadastro de um novo livro no sistema.
 2. Sistema solicita as informações necessárias sobre o livro.
 3. Bibliotecária insere as informações do livro no sistema.
-4. Sistema confirma o cadastro do livro.
+4. Sistema verifica as informações inseridas.
+5. Sistema confirma o cadastro do livro.
 ```
 
 #### Fluxo Alternativo
 
 ```
-1. Livro já está cadastrado no sistema.
-2. Bibliotecária guarda o livro em estoque.
+4. Livro já está cadastrado no sistema.
+- 4.1. Sistema alertará sobre o cadastro do livro já existente.
+- 4.2. Sistema mostrará a quantidade disponível.
+- 4.3. Bibliotecária guarda o livro em estoque.
 ```
 
 ---

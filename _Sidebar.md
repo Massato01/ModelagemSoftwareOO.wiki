@@ -4,6 +4,7 @@
 - 💪 [Equipe](https://github.com/Massato01/Biblioteca-FEI/wiki/Equipe)
 ---
 ### Diagramas
+- 🎆 [Todos os Diagramas](https://github.com/Massato01/Biblioteca-FEI/wiki/Diagramas)
 - ⚙️ [Diagrama de Casos de Uso](https://github.com/Massato01/Biblioteca-FEI/wiki/Diagrama-de-Casos-de-Uso)
 - 🖇️ [Diagrama de Classes](https://github.com/Massato01/Biblioteca-FEI/wiki/Diagrama-de-Classes)
 - 🧮 [Diagrama de Sequências](https://github.com/Massato01/Biblioteca-FEI/wiki/Diagrama-de-Sequências)

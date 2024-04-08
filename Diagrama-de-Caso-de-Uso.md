@@ -55,7 +55,7 @@
 ```
 5. Se a aluna já possuir cadastro
 - 5.1. Sistema alertará sobre o cadastro existente.
-- 5.1. Bibliotecária apenas confirma o cadastro da aluna no sistema.
+- 5.2. Bibliotecária apenas confirma o cadastro da aluna no sistema.
 ```
 
 ---

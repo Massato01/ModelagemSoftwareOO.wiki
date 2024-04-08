@@ -29,5 +29,6 @@
 ![diagrama_de_estados4](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/0f0288b8-e51e-4bde-b985-83eebac102f0)
 * ### Multa
 ![diagrama_de_estados5](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/e75f8649-ef3b-4d27-b1e8-0707975bef21)
-
+* ### Bibliotecária
+![diagrama_de_estados6](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/3e0d609d-d944-424a-afd1-783798b82cfa)
 

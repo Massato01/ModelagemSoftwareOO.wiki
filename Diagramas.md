@@ -31,4 +31,9 @@
 ![diagrama_de_estados5](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/b0d70817-7e2d-43e1-8f44-b7a9a7034946)
 * ### Bibliotecária
 ![diagrama_de_estados6](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/3e0d609d-d944-424a-afd1-783798b82cfa)
+* ### Banco
+![diagrama_de_estados7](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/404daa55-c9e0-452b-83c1-312ed6267efc)
+* ### Devolução
+![diagrama_de_estados8](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/b582d8b3-1d58-423c-a0be-d4376e82dec1)
+
 

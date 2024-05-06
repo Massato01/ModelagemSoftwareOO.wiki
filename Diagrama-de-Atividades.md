@@ -9,3 +9,6 @@
 
 ### Devolução
 ![image](https://github.com/Massato01/Biblioteca-FEI/assets/68063338/fa33ae1f-b195-49b0-9219-685f16bb1d91)
+
+### Pagamento de Multa
+![DiagramaDeAtividades drawio](https://github.com/Massato01/Biblioteca-FEI/assets/106417053/dacd4797-322f-4081-b703-af61f7383b9e)

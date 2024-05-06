@@ -6,3 +6,6 @@
 
 ### Renovação
 ![image](https://github.com/Massato01/Biblioteca-FEI/assets/68063338/18502398-8796-4496-b19e-62ca09cb891c)
+
+### Devolução
+![image](https://github.com/Massato01/Biblioteca-FEI/assets/68063338/fa33ae1f-b195-49b0-9219-685f16bb1d91)
